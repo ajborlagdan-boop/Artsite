@@ -1,0 +1,58 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 20px;
+    background: lightgray;
+    text-align: center;
+}
+
+.about {
+    padding: 20px;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+}
+
+.box {
+    background: gray;
+    margin: 5px;
+    padding: 20px;
+    color: white;
+}
+
+@media (min-width: 600px) {
+    .gallery {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 900px) {
+    .gallery {
+        justify-content: space-around;
+    }
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
